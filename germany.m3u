@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DasErste.de@SD",Das Erste (720p)
+https://s6.hopslan.com/ardX/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-id="DasErste.de@HD",Das Erste HD (1080p)
+https://daserste-live.ard-mcdn.de/daserste/live/hls/int/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El Ministerio del Tiempo S02 E12" tvg-logo="https://image.tmdb.org/t/p/w300/ygCjhB6ArET7oZL18Lswzdf0Lrp.jpg" group-title="★ E-G ★ ",El Ministerio del Tiempo S02 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/38496.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Lo que la verdad esconde: Caso Asunta S01 E04" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3E8dss6fwga7isLvuHn6BvKo5Z8.jpg" group-title="★ H-M ★",Lo que la verdad esconde: Caso Asunta S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40880.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Lo que la verdad esconde: Caso Asunta S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/iUW66kImI3elzeavegtPUKpoxBT.jpg" group-title="★ H-M ★",Lo que la verdad esconde: Caso Asunta S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40877.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los originales S03 E04" tvg-logo="https://image.tmdb.org/t/p/w300/ws0ViLKPhzdFXbtzgaMk85ILE6E.jpg" group-title="★ H-M ★",Los originales S03 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/41079.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Parot S01 E10" tvg-logo="https://image.tmdb.org/t/p/w300/bNcEsGCGWAMZdfgL8aWhiCppob9.jpg" group-title="★ N-S ★",Parot S01 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42603.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Flash S02 E18" tvg-logo="https://image.tmdb.org/t/p/w300/dUqj3M2ZszMSf3zDffaArDYfWCK.jpg" group-title="★ T-Z ★",The Flash S02 E18
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/43804.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Legado S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/rXiNJrlgzr7KrPmwZDFKW5fK7Lw.jpg" group-title="★ SERIES_2025 ★",Legado S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47090.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El encargado S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/kpAxYSvrQKoXBxAlvZdfgrLn1UT.jpg" group-title="★ SERIES_2024 ★",El encargado S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47354.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Pablo Escobar, el patrón del mal S01 E82" tvg-logo="https://image.tmdb.org/t/p/w300/giHgDabzdFf667AIteF5k4X8QUX.jpg" group-title="★ N-S ★",Pablo Escobar, el patrón del mal S01 E82
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64339.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Miss Governor S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/qAVSrewhIqgJ1rB8zGuYdZdfKAD.jpg" group-title="★ SERIES_2025 ★",Miss Governor S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57483.mkv

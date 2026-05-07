@@ -1,0 +1,296 @@
+[2026-05-07 11:59:27] ★ SILVER
+HOST:      http://45.139.122.199:2095
+USER:      Kenneth1  |  PASS: kenneth1
+EXP:       2026-07-05  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 11  |  PACKS: HBO, PPV, SPORT
+M3U:       http://45.139.122.199:2095/get.php?username=Kenneth1&password=kenneth1&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:27] ★ SILVER
+HOST:      http://clientsportals.com:2095
+USER:      p16Um1y7  |  PASS: qd2SJaGC
+EXP:       2026-07-04  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 327  |  PACKS: BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA, NFL
+M3U:       http://clientsportals.com:2095/get.php?username=p16Um1y7&password=qd2SJaGC&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:27] ★ SILVER
+HOST:      http://gndk28.xyz
+USER:      P89KCKC  |  PASS: 53JFRDJ
+EXP:       2027-03-07  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 360  |  PACKS: SKY, BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA
+M3U:       http://gndk28.xyz/get.php?username=P89KCKC&password=53JFRDJ&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:27] ★ SILVER
+HOST:      http://pro.livepro2.com:2095
+USER:      Ersunozyulmaz  |  PASS: HgDqmdi38RLUQc
+EXP:       2026-12-25  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 59  |  PACKS: SKY, BEIN, DAZN, UFC, NFL, SPORT
+M3U:       http://pro.livepro2.com:2095/get.php?username=Ersunozyulmaz&password=HgDqmdi38RLUQc&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ SILVER
+HOST:      http://caffe.link:25461
+USER:      65srdjancile  |  PASS: fV14xyYkRheR
+EXP:       2026-05-08  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 25  |  PACKS: SPORT
+M3U:       http://caffe.link:25461/get.php?username=65srdjancile&password=fV14xyYkRheR&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ SILVER
+HOST:      http://smarts-on.to:2095
+USER:      flixoza12234  |  PASS: 8597751036
+EXP:       2026-12-05  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 109  |  PACKS: BEIN, HBO, SPORT
+M3U:       http://smarts-on.to:2095/get.php?username=flixoza12234&password=8597751036&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ SILVER
+HOST:      https://cf.21xtream-33.xyz
+USER:      c89df8636d  |  PASS: f04db504ef
+EXP:       2027-01-30  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 574  |  PACKS: SKY, BEIN, DAZN, CANAL, ESPN, HBO, PPV, UFC
+M3U:       https://cf.21xtream-33.xyz/get.php?username=c89df8636d&password=f04db504ef&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ SILVER
+HOST:      http://rch55.xyz
+USER:      LAMIRI11500  |  PASS: 2FABED68B1DF
+EXP:       2026-05-25  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 314  |  PACKS: SKY, BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA
+M3U:       http://rch55.xyz/get.php?username=LAMIRI11500&password=2FABED68B1DF&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ SILVER
+HOST:      http://world-service.us:8080
+USER:      nigro  |  PASS: @tryuy28@
+EXP:       2027-04-04  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 43  |  PACKS: SKY, DAZN, SPORT, CHAMPIONS
+M3U:       http://world-service.us:8080/get.php?username=nigro&password=@tryuy28@&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ SILVER
+HOST:      http://m1.ui-sa.to:2095
+USER:      0xif6b5z  |  PASS: op2qw92o
+EXP:       2026-07-27  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 108  |  PACKS: BEIN, HBO, SPORT
+M3U:       http://m1.ui-sa.to:2095/get.php?username=0xif6b5z&password=op2qw92o&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ SILVER
+HOST:      http://caffe.link:25461
+USER:      5144prvitvnared655  |  PASS: 6362gsnwvscretp65363
+EXP:       2026-12-11  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 24  |  PACKS: SPORT
+M3U:       http://caffe.link:25461/get.php?username=5144prvitvnared655&password=6362gsnwvscretp65363&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ SILVER
+HOST:      http://smartntv.pro:25461
+USER:      ALEN-SVE-1  |  PASS: m9BTs59RN58y
+EXP:       2026-11-08  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 32  |  PACKS: SPORT
+M3U:       http://smartntv.pro:25461/get.php?username=ALEN-SVE-1&password=m9BTs59RN58y&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ SILVER
+HOST:      http://dgirey07.xyz:2095
+USER:      1520volkan  |  PASS: nKj7LHk4mH
+EXP:       2026-05-31  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 38  |  PACKS: UFC, NBA, NFL, SPORT
+M3U:       http://dgirey07.xyz:2095/get.php?username=1520volkan&password=nKj7LHk4mH&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:30] ★ SILVER
+HOST:      http://smarts-on.to:2095
+USER:      Ahmad97788530  |  PASS: 97788530
+EXP:       2026-11-21  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 108  |  PACKS: BEIN, HBO, SPORT
+M3U:       http://smarts-on.to:2095/get.php?username=Ahmad97788530&password=97788530&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:30] ★ SILVER
+HOST:      http://185.182.193.203:25461
+USER:      satishbhagat1968  |  PASS: 3yeapvPGdY
+EXP:       2027-02-20  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 15  |  PACKS: General
+M3U:       http://185.182.193.203:25461/get.php?username=satishbhagat1968&password=3yeapvPGdY&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:30] ★ SILVER
+HOST:      https://dns13.top
+USER:      Sala010203  |  PASS: Mrsp14122023
+EXP:       2026-05-19  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 39  |  PACKS: ESPN, HBO, SPORT, PREMIER
+M3U:       https://dns13.top/get.php?username=Sala010203&password=Mrsp14122023&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:31] ★ SILVER
+HOST:      http://45.139.122.199:2095
+USER:      Christian1  |  PASS: christian1
+EXP:       2026-07-21  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 63  |  PACKS: DAZN, HBO, PPV, SPORT, PREMIER, CHAMPIONS
+M3U:       http://45.139.122.199:2095/get.php?username=Christian1&password=christian1&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:31] ★ SILVER
+HOST:      http://hayattv.pepbox.xyz:2095
+USER:      fth0177  |  PASS: 8867fb20c0511c37
+EXP:       2026-09-17  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 70  |  PACKS: SKY, DAZN, UFC, NBA, NFL, F1, SPORT, PREMIER
+M3U:       http://hayattv.pepbox.xyz:2095/get.php?username=fth0177&password=8867fb20c0511c37&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:31] ★ SILVER
+HOST:      http://185.182.193.203:25461
+USER:      rgeys  |  PASS: VePAgX1nJ4
+EXP:       2027-04-12  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 15  |  PACKS: General
+M3U:       http://185.182.193.203:25461/get.php?username=rgeys&password=VePAgX1nJ4&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ SILVER
+HOST:      http://line.dl360.xyz
+USER:      FEzu9110  |  PASS: kMMk7661
+EXP:       2026-09-05  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 328  |  PACKS: SKY, BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA
+M3U:       http://line.dl360.xyz/get.php?username=FEzu9110&password=kMMk7661&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ SILVER
+HOST:      http://pro.platin4k.com:8880
+USER:      MehmetSigincYas  |  PASS: eyYBkujoTyCSSN
+EXP:       2026-09-04  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 33  |  PACKS: DAZN, NBA, F1, SPORT
+M3U:       http://pro.platin4k.com:8880/get.php?username=MehmetSigincYas&password=eyYBkujoTyCSSN&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ SILVER
+HOST:      https://vpn.lux2.top
+USER:      22cf0e04738a  |  PASS: 761c22ea98
+EXP:       2026-12-06  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 622  |  PACKS: SKY, BEIN, DAZN, CANAL, ESPN, HBO, PPV, UFC
+M3U:       https://vpn.lux2.top/get.php?username=22cf0e04738a&password=761c22ea98&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:33] ★ SILVER
+HOST:      http://195.128.27.253:2095
+USER:      zFc4De3C  |  PASS: bhhEXpE
+EXP:       2026-05-27  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 326  |  PACKS: BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA, NFL
+M3U:       http://195.128.27.253:2095/get.php?username=zFc4De3C&password=bhhEXpE&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:33] ★ SILVER
+HOST:      https://rshane1.252536.xyz
+USER:      esra44  |  PASS: 44esra
+EXP:       2026-06-01  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 73  |  PACKS: SKY, BEIN, DAZN, PPV, NFL, SPORT, PREMIER
+M3U:       https://rshane1.252536.xyz/get.php?username=esra44&password=44esra&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:33] ★ SILVER
+HOST:      http://azertvpro.com:2095
+USER:      8628364pasababasi  |  PASS: aKP6EktnzdU4
+EXP:       2026-05-30  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 38  |  PACKS: SKY, DAZN, UFC, NBA, NFL, F1, SPORT, PREMIER
+M3U:       http://azertvpro.com:2095/get.php?username=8628364pasababasi&password=aKP6EktnzdU4&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:34] ★ SILVER
+HOST:      http://185.182.193.203:25461
+USER:      Motel6gg  |  PASS: PB2733946
+EXP:       2026-06-03  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 15  |  PACKS: General
+M3U:       http://185.182.193.203:25461/get.php?username=Motel6gg&password=PB2733946&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:35] ★ SILVER
+HOST:      http://asterix-iptv.club:25461
+USER:      9879marcetic  |  PASS: 56gfaswwertbno89
+EXP:       2026-09-18  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 24  |  PACKS: SPORT
+M3U:       http://asterix-iptv.club:25461/get.php?username=9879marcetic&password=56gfaswwertbno89&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:35] ★ SILVER
+HOST:      http://195.128.27.253:2095
+USER:      wpdZBYYz  |  PASS: qhG5mF5
+EXP:       2026-07-27  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 327  |  PACKS: BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA, NFL
+M3U:       http://195.128.27.253:2095/get.php?username=wpdZBYYz&password=qhG5mF5&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:36] ★ SILVER
+HOST:      http://fastrunner.live:8080
+USER:      2rSvsynKRJ  |  PASS: 5GHeYZFNwI
+EXP:       2026-08-01  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 14  |  PACKS: PPV, SPORT
+M3U:       http://fastrunner.live:8080/get.php?username=2rSvsynKRJ&password=5GHeYZFNwI&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:36] ★ SILVER
+HOST:      http://mitvpro.online:25461
+USER:      dtGKZ8fMtwKkmvn  |  PASS: ZEbkUYDMEfCwDcE
+EXP:       2026-11-30  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 0  |  PACKS: General
+M3U:       http://mitvpro.online:25461/get.php?username=dtGKZ8fMtwKkmvn&password=ZEbkUYDMEfCwDcE&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:36] ★ SILVER
+HOST:      http://caffe.link:25461
+USER:      6655stickamazon  |  PASS: 6554fadmdbdhtr6
+EXP:       2026-08-17  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 24  |  PACKS: SPORT
+M3U:       http://caffe.link:25461/get.php?username=6655stickamazon&password=6554fadmdbdhtr6&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:36] ★ SILVER
+HOST:      http://tecnolar.site:2095
+USER:      Aslan.153  |  PASS: 89EUYWG2lO
+EXP:       2026-11-01  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 239  |  PACKS: SKY, DAZN, UFC, NBA, NFL, F1, SPORT, PREMIER
+M3U:       http://tecnolar.site:2095/get.php?username=Aslan.153&password=89EUYWG2lO&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:37] ★ SILVER
+HOST:      https://65grtw.670416.xyz
+USER:      01nuri01  |  PASS: 01082023nri
+EXP:       2026-08-06  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 40  |  PACKS: BEIN, SPORT
+M3U:       https://65grtw.670416.xyz/get.php?username=01nuri01&password=01082023nri&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:37] ★ SILVER
+HOST:      http://185.182.193.203:25461
+USER:      harshpatel081296  |  PASS: BAN6277843
+EXP:       2027-04-06  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 2  |  PACKS: General
+M3U:       http://185.182.193.203:25461/get.php?username=harshpatel081296&password=BAN6277843&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:37] ★ SILVER
+HOST:      http://gndk28.xyz
+USER:      oscardasilvaibo  |  PASS: K35GBXM
+EXP:       2026-05-17  |  MAX_CONN: 1  |  ACTIVE: 2
+LIVE CATS: 360  |  PACKS: SKY, BEIN, DAZN, CANAL, ESPN, HBO, PPV, NBA
+M3U:       http://gndk28.xyz/get.php?username=oscardasilvaibo&password=K35GBXM&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:38] ★ SILVER
+HOST:      http://dzcvip1.xyz:2095
+USER:      brknt1931cep  |  PASS: brk2404ss00
+EXP:       2026-06-03  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 243  |  PACKS: SKY, DAZN, UFC, NBA, NFL, F1, SPORT, PREMIER
+M3U:       http://dzcvip1.xyz:2095/get.php?username=brknt1931cep&password=brk2404ss00&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:39] ★ SILVER
+HOST:      http://asterix-iptv.club:25461
+USER:      65srdjancile  |  PASS: fV14xyYkRheR
+EXP:       2026-05-08  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 25  |  PACKS: SPORT
+M3U:       http://asterix-iptv.club:25461/get.php?username=65srdjancile&password=fV14xyYkRheR&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+

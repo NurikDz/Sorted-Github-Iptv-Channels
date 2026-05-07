@@ -1,0 +1,59 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Dokusat.de@SD",Dokusat (1080p)
+https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Animal Kingdom S04 E01" tvg-logo="https://image.tmdb.org/t/p/w300/bV7yQVA9DeskhLlQPnBctUizvrq.jpg" group-title="★ A-D ★ ",Animal Kingdom S04 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/37040.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Fear the Walking Dead S02 E13" tvg-logo="https://image.tmdb.org/t/p/w300/6cG7uSAAjfN5ZqkVnifhY5VQiHu.jpg" group-title="★ E-G ★ ",Fear the Walking Dead S02 E13
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/38916.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Las Kardashian S03 E05" tvg-logo="https://image.tmdb.org/t/p/w300/iIuVfjtV8o2BPia7y7NBcT5kWCr.jpg" group-title="★ H-M ★",Las Kardashian S03 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40676.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los hombres de Paco S07 E02" tvg-logo="https://image.tmdb.org/t/p/w300/cwjom1Z5pXGPEu4CbszxmJ4B8N8.jpg" group-title="★ H-M ★",Los hombres de Paco S07 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40989.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Marvel Agentes de S.H.I.E.L.D. S07 E11" tvg-logo="https://image.tmdb.org/t/p/w300/moduxusarIDsIYkKdnnPEr0Ixnh.jpg" group-title="★ H-M ★",Marvel Agentes de S.H.I.E.L.D. S07 E11
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/41693.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Modern Family S11 E11" tvg-logo="https://image.tmdb.org/t/p/w300/evUbQr3USAPQDQE31PVGnVgaysF.jpg" group-title="★ H-M ★",Modern Family S11 E11
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42038.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nashville S06 E06" tvg-logo="https://image.tmdb.org/t/p/w300/zBefoFbgrCBSDZ0j92UMVDEu7xU.jpg" group-title="★ N-S ★",Nashville S06 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42310.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Noche de chicas S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/fnS8Hs8zNlhdYBGAoQGDTNcNBCW.jpg" group-title="★ N-S ★",Noche de chicas S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42383.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Outlander S07 E06" tvg-logo="https://image.tmdb.org/t/p/w300/lNF5TVS0a6dZJwlHKaY9fnJCBS3.jpg" group-title="★ N-S ★",Outlander S07 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64290.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Solo asesinatos en el edificio S02 E02" tvg-logo="https://image.tmdb.org/t/p/w300/g8eMO8RR23sHEdKi8SDCbSritqo.jpg" group-title="★ N-S ★",Solo asesinatos en el edificio S02 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/43372.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Girlfriend Experience S03 E02" tvg-logo="https://image.tmdb.org/t/p/w300/usas3VDbedCi2ACQWIFMjY2wor6.jpg" group-title="★ T-Z ★",The Girlfriend Experience S03 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/43952.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El caso Asunta S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/eLK32jY6aS4xXoIWQ7Mt4ABC5CG.jpg" group-title="★ E-G ★ ",El caso Asunta S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45586.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los gringo hunters S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/hABcel95YFX7CdzDSW21j05jA6I.jpg" group-title="★ SERIES_2025 ★",Los gringo hunters S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/56714.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La encrucijada S01 E52" tvg-logo="https://image.tmdb.org/t/p/w300/5NBc99LfT0mQ3Nn5ZOAl0HqyNKL.jpg" group-title="★ SERIES_2025 ★",La encrucijada S01 E52
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61723.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Incontrolables S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/AcBSdcEcLmsCwSO3F60yOtx9aDX.jpg" group-title="★ SERIES_2025 ★",Incontrolables S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58522.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Henry Danger S05 E35" tvg-logo="https://image.tmdb.org/t/p/w300/1OKeWabc0jKwaiH4DlyMLw95xCe.jpg" group-title="★ H-M ★",Henry Danger S05 E35
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59026.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Monstruo: La historia de Ed Gein S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/jYQecik7g6tHEyAyOMsbyCBS1Vt.jpg" group-title="★ SERIES_2025 ★",Monstruo: La historia de Ed Gein S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59040.mkv
+#EXTINF:-1 tvg-id="" tvg-name="24 S02 E02" tvg-logo="https://image.tmdb.org/t/p/w300/zPaYsRtQdlNN6CKXbXHiYcBSeYj.jpg" group-title="★ A-D ★ ",24 S02 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/60726.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/aJdmRPjPPUrZe1hUIpScjdbpNHO.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64599.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E08" tvg-logo="https://image.tmdb.org/t/p/w300/bLlQdIk59806tJela0VKltHTrAi.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E08
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64601.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E14" tvg-logo="https://image.tmdb.org/t/p/w300/uww4j9MYWAYx1N5qlYDiTgf9PM3.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E14
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64604.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E10" tvg-logo="https://image.tmdb.org/t/p/w300/aM3UdyS6mqmOh4wW8qiQliTYAt1.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64602.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E16" tvg-logo="https://image.tmdb.org/t/p/w300/oqmpIETb0JaFBxlsPF5PTWkgRmI.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E16
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64605.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E20" tvg-logo="https://image.tmdb.org/t/p/w300/doaBxNchToYNiBGIrzmDsljw55L.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E20
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64607.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Spartacus: House of Ashur S01 E12" tvg-logo="https://image.tmdb.org/t/p/w300/h5IMRZhmJv9WDH5nUMzA0WYxSjo.jpg" group-title="★ SERIES_2025 ★",Spartacus: House of Ashur S01 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64603.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Death of Bunny Munro S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/mhQoQM38ZJix9OABCySx1SrtTmw.jpg" group-title="★ SERIES_2025 ★",The Death of Bunny Munro S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/62995.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Love Story: John F. Kennedy Jr. y Carolyn Bessette S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/yWk2HYSBFoXpgHKzwwWRRNbcsfv.jpg" group-title="★ SERIES_2026 ★",Love Story: John F. Kennedy Jr. y Carolyn Bessette S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63415.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los no elegidos S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/9R9yKhpM0EaRBBmQpiERpvCbseZ.jpg" group-title="★ SERIES_2026 ★",Los no elegidos S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64992.mkv

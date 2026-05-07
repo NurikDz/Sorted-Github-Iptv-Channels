@@ -1,0 +1,77 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MBCMasrDrama.sa@SD",MBC Masr Drama (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8
+#EXTINF:-1 tvg-id="MBCPlusDrama.sa@SD",MBC+ Drama (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8
+#EXTINF:-1 tvg-id="MBCLoud.sa@SD",MBC Loud (1080p)
+https://d2lfa0y84k5bwn.cloudfront.net/out/v1/86dd4506a70c4d7fb35e2ab50296d9a3/index.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaKSA.sa@SD",Rotana Cinema KSA (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaDrama.sa@SD",Rotana Drama (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaKhalijia.sa@SD",Rotana Khalijia (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaComedy.sa@SD",Rotana Comedy (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaClassic.sa@SD",Rotana Classic (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/classical_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaMusic.sa@SD",Rotana Music (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaClip.sa@SD",Rotana Clip (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/clip_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="IqraaArabic.sa@SD",Iqraa Arabic (1080p) [Not 24/7]
+https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8
+#EXTINF:-1 tvg-id="DW.de@Arabic",DW Arabic (1080p)
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Friends S02 E24" tvg-logo="https://image.tmdb.org/t/p/w300/3o85MotMLDmbCPIiIwCfPYzDYgY.jpg" group-title="★ E-G ★ ",Friends S02 E24
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39069.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los originales S02 E09" tvg-logo="https://image.tmdb.org/t/p/w300/eECXjxOimBCQ2HHHf8QlHfrq7jF.jpg" group-title="★ H-M ★",Los originales S02 E09
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/41062.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Monarch S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/gStVEUOsn4nDlxlh0lY92HkTYMS.jpg" group-title="★ H-M ★",Monarch S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42046.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Outlander S03 E12" tvg-logo="https://image.tmdb.org/t/p/w300/iaLsEPlOlmBCiydOiGXhmadohAK.jpg" group-title="★ N-S ★",Outlander S03 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42511.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Succession S04 E07" tvg-logo="https://image.tmdb.org/t/p/w300/AequFivGIhmbcFeKWG5tjve8amq.jpg" group-title="★ N-S ★",Succession S04 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45454.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Blacklist S02 E13" tvg-logo="https://image.tmdb.org/t/p/w300/m7jmbcT8uw0kCtEvbABgSN2Sl6l.jpg" group-title="★ T-Z ★",The Blacklist S02 E13
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/43575.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S03 E15" tvg-logo="https://image.tmdb.org/t/p/w300/jCtg4PrDMfcioSNH28N5j3NOG5Y.jpg" group-title="★ T-Z ★",The Walking Dead S03 E15
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44515.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S05 E16" tvg-logo="https://image.tmdb.org/t/p/w300/AggwP6B8kTnaiKPsS90SzP4OsN4.jpg" group-title="★ T-Z ★",The Walking Dead S05 E16
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44548.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S09 E03" tvg-logo="https://image.tmdb.org/t/p/w300/icelNITmbClMy12HFulvrnjWx6P.jpg" group-title="★ T-Z ★",The Walking Dead S09 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44599.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead S10 E21" tvg-logo="https://image.tmdb.org/t/p/w300/sSc2DMYwOxBzaET6ezuLh6bUC7x.jpg" group-title="★ T-Z ★",The Walking Dead S10 E21
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44633.mkv
+#EXTINF:-1 tvg-id="" tvg-name="This Is Us S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/p5Sscxqcw1RQrn70s1Rwx9i94ha.jpg" group-title="★ T-Z ★",This Is Us S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44752.mkv
+#EXTINF:-1 tvg-id="" tvg-name="This Is Us S03 E17" tvg-logo="https://image.tmdb.org/t/p/w300/yBbuLBosNOk58hYT9d462sWA6BM.jpg" group-title="★ T-Z ★",This Is Us S03 E17
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44801.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Yellowstone S01 E05" tvg-logo="https://image.tmdb.org/t/p/w300/ehPPF0uko10BRjosnHZ0XLd8eyf.jpg" group-title="★ T-Z ★",Yellowstone S01 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45580.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los favoritos de Midas S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/3X8b2yvIbo1DIeHMBce2YGkCZix.jpg" group-title="★ H-M ★",Los favoritos de Midas S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45959.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Legado S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/caDXjNvyMBCoj6RPVnKvtFO4DwH.jpg" group-title="★ SERIES_2025 ★",Legado S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47095.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El encargado S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/mLmbcFxry5MXVrybRX5KMDKNUUB.jpg" group-title="★ SERIES_2024 ★",El encargado S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47355.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Teen Wolf S03 E03" tvg-logo="https://image.tmdb.org/t/p/w300/gOsNAJpnV9LyVgc3CbHXeqYreHq.jpg" group-title="★ T-Z ★",Teen Wolf S03 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57436.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Teen Wolf S05 E11" tvg-logo="https://image.tmdb.org/t/p/w300/kCwRXE5I88ZrYiW6zHNNmbcSNQS.jpg" group-title="★ T-Z ★",Teen Wolf S05 E11
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57593.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mi vida con los chicos Walter S02 E08" tvg-logo="https://image.tmdb.org/t/p/w300/qfWSSc2Z8Jbr7Z05jhaAxntEpVV.jpg" group-title="★ H-M ★",Mi vida con los chicos Walter S02 E08
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58002.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Carnival Row S02 E04" tvg-logo="https://image.tmdb.org/t/p/w300/lHFa2J5YsCtr5A1zMPSSCjvln8F.jpg" group-title="★ A-D ★ ",Carnival Row S02 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57818.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Deadwind S01 E09" tvg-logo="https://image.tmdb.org/t/p/w300/7GpCyW2wwj2hqjjh7708OSN9HvL.jpg" group-title="★ A-D ★ ",Deadwind S01 E09
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58102.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Runarounds S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/ugCKMP68pRTbDl35Wfrz9SscyKs.jpg" group-title="★ SERIES_2025 ★",The Runarounds S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58042.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter S02 E12" tvg-logo="https://image.tmdb.org/t/p/w300/4uOSnM1yV7azULevXV29lcCNXAt.jpg" group-title="★ A-D ★ ",Dexter S02 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58638.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Thunderman S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/bAVrku9oCy4eTozIVdiinpSsCFf.jpg" group-title="★ H-M ★",Los Thunderman S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58762.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Thunderman S04 E25" tvg-logo="https://image.tmdb.org/t/p/w300/30ssCbmp71myDsE2QfPCOezfwhN.jpg" group-title="★ H-M ★",Los Thunderman S04 E25
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58856.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La nueva brigada S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/4wIhlEgijZEposnLqBzH51LvwaJ.jpg" group-title="★ SERIES_2025 ★",La nueva brigada S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59053.mkv

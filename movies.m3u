@@ -1,0 +1,39 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="MoviesAction.sa@SD",Movies Action (1080p)
+https://shls-live-enc.edgenextcdn.net/out/v1/46079e838e65490c8299f902a7731168/index.m3u8
+#EXTINF:-1 tvg-id="MoviesThriller.sa@SD",Movies Thriller (1080p)
+https://shls-live-enc.edgenextcdn.net/out/v1/f6d718e841f8442f8374de47f18c93a7/index.m3u8
+#EXTINF:-1 tvg-id="RotanaCinemaKSA.sa@SD",Rotana Cinema KSA (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/cinema_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="CinemaWorld.my@SD",CinemaWorld (720p)
+http://103.58.160.157:8278/720-CINEMAWORLD/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="FROM S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/mMGMvT9ldQW6Zd85sRafpJL8IMM.jpg" group-title="★ E-G ★ ",FROM S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39257.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nashville S02 E13" tvg-logo="https://image.tmdb.org/t/p/w300/oYO4rcZVASK2aT1PBmgmFpmf8LN.jpg" group-title="★ N-S ★",Nashville S02 E13
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42230.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Outlander S02 E15" tvg-logo="https://image.tmdb.org/t/p/w300/jFHO3XIdiinemGmildD9mmBlehl.jpg" group-title="★ N-S ★",Outlander S02 E15
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64274.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Van Helsing S02 E12" tvg-logo="https://image.tmdb.org/t/p/w300/a93m9AfD6BurJ1OF5mgmJI6tGwO.jpg" group-title="★ T-Z ★",Van Helsing S02 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44985.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hijos de la anarquía S07 E10" tvg-logo="https://image.tmdb.org/t/p/w300/sLjF9mGMu0EfssDxUP9kV7LiUDb.jpg" group-title="★ H-M ★",Hijos de la anarquía S07 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/48025.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hijos de la anarquía S05 E09" tvg-logo="https://image.tmdb.org/t/p/w300/kC8Pge1q3MLMgmJSvWdvxGsz25f.jpg" group-title="★ H-M ★",Hijos de la anarquía S05 E09
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47998.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Star Trek: Strange New Worlds S02 E05" tvg-logo="https://image.tmdb.org/t/p/w300/An9V1HboTzyLOCzEBygUHZiEmRG.jpg" group-title="★ N-S ★",Star Trek: Strange New Worlds S02 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58144.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Star Trek: Strange New Worlds S03 E10" tvg-logo="https://image.tmdb.org/t/p/w300/orhTTIshYMwHRcsLmgmePXo0cHg.jpg" group-title="★ N-S ★",Star Trek: Strange New Worlds S03 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58602.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Old Money S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/mbPwOUCtU1R4c0sHboVKS7uTpvG.jpg" group-title="★ SERIES_2025 ★",Old Money S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59373.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Naked Attraction España S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/scVaYdLp7nSCxf7vofCtH7Ta3EC.jpg" group-title="★ SERIES_2024 ★",Naked Attraction España S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63504.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Naked Attraction España S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/efrIsyBgCD8Udo72Svcm1VIdONK.jpg" group-title="★ SERIES_2024 ★",Naked Attraction España S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63505.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Naked Attraction España S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/2seILgsytNdI2BndUaMfi9EgzW5.jpg" group-title="★ SERIES_2024 ★",Naked Attraction España S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63507.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Naked Attraction España S01 E05" tvg-logo="https://image.tmdb.org/t/p/w300/9hXcOyFuC5ZxQNPrBUlTpnz7rLe.jpg" group-title="★ SERIES_2024 ★",Naked Attraction España S01 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63508.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Naked Attraction España S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/tQI4DCX7UfiYMXy7GafdRjL5vhc.jpg" group-title="★ SERIES_2024 ★",Naked Attraction España S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63509.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los misterios de Laura S02 E10" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/whNfD2UVnWoCmGMpiCD2V60G2R2.jpg" group-title="★ H-M ★",Los misterios de Laura S02 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/65287.mkv

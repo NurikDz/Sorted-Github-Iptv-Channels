@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="NiederbayernTVPassau.de@SD",Niederbayern TV Passau (1080p)
+https://stream03.welocal.stream/stream/fhd-nbypassau_49171/ngrp:stream_all/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Homeland S05 E08" tvg-logo="https://image.tmdb.org/t/p/w300/oqhiv3YIwvXAOhplsczffCKoTVN.jpg" group-title="★ H-M ★",Homeland S05 E08
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39819.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los hombres de Paco S07 E01" tvg-logo="https://image.tmdb.org/t/p/w300/56CG32BD5TvAkgb0IcTvpg2hJzl.jpg" group-title="★ H-M ★",Los hombres de Paco S07 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40988.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los originales S05 E12" tvg-logo="https://image.tmdb.org/t/p/w300/a8SZjTpo7peoy0bJH5xTvnZ6N0N.jpg" group-title="★ H-M ★",Los originales S05 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/46037.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Nashville S05 E18" tvg-logo="https://image.tmdb.org/t/p/w300/kfMwfiWed5TvpFMv19KoEUiOtH1.jpg" group-title="★ N-S ★",Nashville S05 E18
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42300.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Great S02 E10" tvg-logo="https://image.tmdb.org/t/p/w300/rzgztVpVoH9XslOFfVnQXZ19XzZ.jpg" group-title="★ T-Z ★",The Great S02 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44140.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Vikingos: Valhalla S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/yDTxw1zpsyN6yAqf4rbtpTVp6a5.jpg" group-title="★ T-Z ★",Vikingos: Valhalla S01 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45574.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Sinner S03 E07" tvg-logo="https://image.tmdb.org/t/p/w300/3IyTtVn6c63dOcRTObFIxb2n67q.jpg" group-title="★ T-Z ★",The Sinner S03 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/56525.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Chicago Fire S05 E20" tvg-logo="https://image.tmdb.org/t/p/w300/ejhgwxZEktJI3jNcdyNkE8elTvP.jpg" group-title="★ A-D ★ ",Chicago Fire S05 E20
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57841.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dexter S06 E11" tvg-logo="https://image.tmdb.org/t/p/w300/cTvPiVOaxZ6IQFOUZr0elDHqpW8.jpg" group-title="★ A-D ★ ",Dexter S06 E11
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58685.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Los Thunderman S01 E13" tvg-logo="https://image.tmdb.org/t/p/w300/uyUtVPSw1iMM0rVp1vYms2dJRb4.jpg" group-title="★ H-M ★",Los Thunderman S01 E13
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58773.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Henry Danger S02 E14" tvg-logo="https://image.tmdb.org/t/p/w300/uCfh4IoUq6TvnFCyAeKP85z8r8O.jpg" group-title="★ H-M ★",Henry Danger S02 E14
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58944.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Old Money S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/h6EeDtVNK13bOtIEoPbFT9rrP1d.jpg" group-title="★ SERIES_2025 ★",Old Money S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59371.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Easy S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/r9HBysw1RhxF88ih9MelTvNopqh.jpg" group-title="★ E-G ★ ",Easy S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59767.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Scorpion S04 E14" tvg-logo="https://image.tmdb.org/t/p/w300/pphuo2aAI7CN7IAEaZENeSPtVpP.jpg" group-title="★ N-S ★",Scorpion S04 E14
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/62407.mkv

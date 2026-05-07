@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="Té negro (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7nNVLiIRxlCX0z4nPOs2mSPg8zw.jpg" group-title="★ PELICULAS ★",Té negro (2024)
+http://87.98.133.16:2095/movie/Raulpascualoficina/Raulpascualoficinapsw/16233.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Homeland S03 E07" tvg-logo="https://image.tmdb.org/t/p/w300/qh2pVN8ZL5eFGGYYnpoSLZDcqVw.jpg" group-title="★ H-M ★",Homeland S03 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39794.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Juego de tronos S03 E04" tvg-logo="https://image.tmdb.org/t/p/w300/veYx7AoKhxC8Pz8EThNpoOxeSGX.jpg" group-title="★ H-M ★",Juego de tronos S03 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39970.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Mujer S02 E31" tvg-logo="https://image.tmdb.org/t/p/w300/nPOpLN9i26QYMyrW2V8qkief770.jpg" group-title="★ H-M ★",Mujer S02 E31
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42144.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Chicago Fire S10 E07" tvg-logo="https://image.tmdb.org/t/p/w300/85VjnaYPrL7NpOBSmAhz993S8CA.jpg" group-title="★ A-D ★ ",Chicago Fire S10 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57946.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Ayla y Los Mirror S01 E25" tvg-logo="https://image.tmdb.org/t/p/w300/gSGST0As7HXgBYLNPoD5MtmiKrS.jpg" group-title="★ A-D ★ ",Ayla y Los Mirror S01 E25
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58888.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Abogado de oficio S01 E11" tvg-logo="https://image.tmdb.org/t/p/w300/y8eOd28keMN1twrADKxcnpovqA4.jpg" group-title="★ SERIES_2025 ★",Abogado de oficio S01 E11
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/62288.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Reacher S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/3GT2msFS0C4KdEDeD9TR2NPOS1s.jpg" group-title="★ N-S ★",Reacher S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63172.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El fuego de la venganza S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/wNPOZAlduGULcdrhIoDRXXBPKee.jpg" group-title="★ SERIES_2026 ★",El fuego de la venganza S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/65165.mkv

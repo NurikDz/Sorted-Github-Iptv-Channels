@@ -1,0 +1,19 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AsharqNews.sa@SD",Asharq News (1080p)
+https://live-news.asharq.com/asharq.m3u8
+#EXTINF:-1 tvg-id="AsharqNews.sa@SD",Asharq News (1080p)
+https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/manifest.mpd
+#EXTINF:-1 tvg-id="AsharqNews.sa@SD",Asharq News (1080p)
+https://svs.itworkscdn.net/bloomberarlive/bloomberg.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="AsharqNews.sa@SD",Asharq News (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-asharq/10ae30c64e21402c8116a7fb1e5aa789/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Modern Family S09 E21" tvg-logo="https://image.tmdb.org/t/p/w300/cQASPYqzWwmgNQqmLGlWuoE4CnN.jpg" group-title="★ H-M ★",Modern Family S09 E21
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42004.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sin novedad S01 E05" tvg-logo="https://image.tmdb.org/t/p/w300/49jJnfCjkcNnQFXoQNP3Dndp1vo.jpg" group-title="★ N-S ★",Sin novedad S01 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/43217.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Billions S07 E02" tvg-logo="https://image.tmdb.org/t/p/w300/eoZcnNVO8nteuz0bZMLruwBHmJ5.jpg" group-title="★ A-D ★ ",Billions S07 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47604.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Henry Danger S03 E04" tvg-logo="https://image.tmdb.org/t/p/w300/wNJewrBAqd0Vk4u5GUK6OmocnNg.jpg" group-title="★ H-M ★",Henry Danger S03 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58953.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El precio de una confesión S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/l3Pp7iU6MF4lEcnNyHlFyg5cKZc.jpg" group-title="★ SERIES_2025 ★",El precio de una confesión S01 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61460.mkv

@@ -1,0 +1,27 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlSaudiya.sa@SD",Al Saudiya (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8
+#EXTINF:-1 tvg-id="SaudiaRadio.sa@SD",Saudia Radio (1080p)
+https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
+#EXTINF:-1 tvg-id="AlSaudiya.sa@SD",Al Saudiya (360p)
+https://cdn-globecast.akamaized.net/live/eds/saudi_tv/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="SaudiThaqafiyaTV.sa@SD",Saudi Thaqafiya TV (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8
+#EXTINF:-1 tvg-id="SBC.sa@SD",SBC (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
+#EXTINF:-1 tvg-id="AlSaudiyaAlaan.sa@SD",Al Saudiya Alaan (1080p)
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El joven Sheldon S04 E09" tvg-logo="https://image.tmdb.org/t/p/w300/beJZsBcFLeymWAWrUYzJB2whEZd.jpg" group-title="★ E-G ★ ",El joven Sheldon S04 E09
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/46257.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Grace y Frankie S06 E05" tvg-logo="https://image.tmdb.org/t/p/w300/hSkqnPYuHSBCglM4cU7lOl8SG5X.jpg" group-title="★ E-G ★ ",Grace y Frankie S06 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39546.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Legacies S02 E12" tvg-logo="https://image.tmdb.org/t/p/w300/sV3NxxYSbc33h5S0ZSlxVpFS6qz.jpg" group-title="★ H-M ★",Legacies S02 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40771.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Patria S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/xAkRy8K5oi0SbCeydqfReISRtyP.jpg" group-title="★ N-S ★",Patria S01 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64375.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Mandalorian S03 E04" tvg-logo="https://image.tmdb.org/t/p/w300/jtH7v1yusbC0Lj3jAT8W2aEbbW3.jpg" group-title="★ T-Z ★",The Mandalorian S03 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45469.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El cuerpo en llamas S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/tjvCzLKo5C59PFp1tKVJSBcTVJ.jpg" group-title="★ E-G ★ ",El cuerpo en llamas S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45613.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Chicago Fire S05 E18" tvg-logo="https://image.tmdb.org/t/p/w300/3DjmM9NCxmXXSzazcWFupkmfsBc.jpg" group-title="★ A-D ★ ",Chicago Fire S05 E18
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57839.mkv

@@ -1,0 +1,312 @@
+[2026-05-07 11:59:27] ★ GOLD
+HOST:      http://dreamtv22.info:25461
+USER:      975060213986  |  PASS: 213611859014
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 45  |  PACKS: SKY, BEIN, SPORT
+M3U:       http://dreamtv22.info:25461/get.php?username=975060213986&password=213611859014&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:27] ★ GOLD
+HOST:      http://51.81.106.100:25461
+USER:      ednabynum  |  PASS: 97486232
+EXP:       2026-05-20  |  MAX_CONN: 2  |  ACTIVE: 1
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://51.81.106.100:25461/get.php?username=ednabynum&password=97486232&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:27] ★ GOLD
+HOST:      http://dreamtv22.info:25461
+USER:      213133786771  |  PASS: 742571052842
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 47  |  PACKS: SKY, BEIN, SPORT
+M3U:       http://dreamtv22.info:25461/get.php?username=213133786771&password=742571052842&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:27] ★ GOLD
+HOST:      https://albamax.xyz
+USER:      metitv  |  PASS: EuxFySWYeu
+EXP:       Unlimited  |  MAX_CONN: 150  |  ACTIVE: 20
+LIVE CATS: 2  |  PACKS: SPORT
+M3U:       https://albamax.xyz/get.php?username=metitv&password=EuxFySWYeu&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ GOLD
+HOST:      http://dreamtv22.info:25461
+USER:      832559297867  |  PASS: 099382873472
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 45  |  PACKS: SKY, BEIN, SPORT
+M3U:       http://dreamtv22.info:25461/get.php?username=832559297867&password=099382873472&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ GOLD
+HOST:      http://iptv.nextnet.krd:25461
+USER:      nextnet  |  PASS: 3738
+EXP:       Unlimited  |  MAX_CONN: 0  |  ACTIVE: 10
+LIVE CATS: 11  |  PACKS: SPORT
+M3U:       http://iptv.nextnet.krd:25461/get.php?username=nextnet&password=3738&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:28] ★ GOLD
+HOST:      http://apx-me.com:8880
+USER:      live%3Apersian_share  |  PASS: Hs6guU9ziF
+EXP:       2026-09-05  |  MAX_CONN: 1000  |  ACTIVE: 985
+LIVE CATS: 54  |  PACKS: SKY, SPORT
+M3U:       http://apx-me.com:8880/get.php?username=live%3Apersian_share&password=Hs6guU9ziF&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      http://redworld.pro:8880
+USER:      jhon670  |  PASS: eMwQGD7QrzBk
+EXP:       2026-05-10  |  MAX_CONN: 3  |  ACTIVE: 2
+LIVE CATS: 66  |  PACKS: CANAL, PPV, UFC, NBA, NFL
+M3U:       http://redworld.pro:8880/get.php?username=jhon670&password=eMwQGD7QrzBk&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      http://213.163.114.23:25461
+USER:      ipko  |  PASS: M8TATzJPXe
+EXP:       Unlimited  |  MAX_CONN: 30  |  ACTIVE: 20
+LIVE CATS: 0  |  PACKS: General
+M3U:       http://213.163.114.23:25461/get.php?username=ipko&password=M8TATzJPXe&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      http://tkosportz.live:25461
+USER:      miss.sara  |  PASS: 8749634
+EXP:       2026-09-25  |  MAX_CONN: 2  |  ACTIVE: 1
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://tkosportz.live:25461/get.php?username=miss.sara&password=8749634&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      http://51.222.111.105:25461
+USER:      NtvPlay2025  |  PASS: NtvPlay2025
+EXP:       Unlimited  |  MAX_CONN: 0  |  ACTIVE: 2
+LIVE CATS: 2  |  PACKS: General
+M3U:       http://51.222.111.105:25461/get.php?username=NtvPlay2025&password=NtvPlay2025&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      https://stoneplay33.top
+USER:      Sasa%40joel2025  |  PASS: 800957274
+EXP:       2026-05-16  |  MAX_CONN: 2  |  ACTIVE: 1
+LIVE CATS: 68  |  PACKS: SKY, DAZN, ESPN, HBO, PPV, UFC, NBA, SPORT
+M3U:       https://stoneplay33.top/get.php?username=Sasa%40joel2025&password=800957274&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      http://fastream.xyz:8080
+USER:      957989503tv  |  PASS: a7m92w
+EXP:       2026-10-04  |  MAX_CONN: 3  |  ACTIVE: 0
+LIVE CATS: 125  |  PACKS: BEIN, DAZN, CANAL, PPV, NBA, NFL, SPORT
+M3U:       http://fastream.xyz:8080/get.php?username=957989503tv&password=a7m92w&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:29] ★ GOLD
+HOST:      http://dreamtv22.info:25461
+USER:      270466993539  |  PASS: 956336752664
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 1
+LIVE CATS: 47  |  PACKS: SKY, BEIN, SPORT
+M3U:       http://dreamtv22.info:25461/get.php?username=270466993539&password=956336752664&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:30] ★ GOLD
+HOST:      http://mainsev.serveftp.com:8880
+USER:      Daniel-Buleac  |  PASS: jB3d4tZcWx
+EXP:       2026-09-29  |  MAX_CONN: 4  |  ACTIVE: 0
+LIVE CATS: 40  |  PACKS: SPORT
+M3U:       http://mainsev.serveftp.com:8880/get.php?username=Daniel-Buleac&password=jB3d4tZcWx&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:30] ★ GOLD
+HOST:      http://gomn.xplus2.xyz:2095
+USER:      Tourobox1-qXAJ6F0zWU  |  PASS: i0N2XhD4BP
+EXP:       2033-08-24  |  MAX_CONN: 4  |  ACTIVE: 0
+LIVE CATS: 16  |  PACKS: BEIN, SPORT
+M3U:       http://gomn.xplus2.xyz:2095/get.php?username=Tourobox1-qXAJ6F0zWU&password=i0N2XhD4BP&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:30] ★ GOLD
+HOST:      http://207.246.114.254:25461
+USER:      gabysports  |  PASS: gabysports
+EXP:       Unlimited  |  MAX_CONN: 500  |  ACTIVE: 0
+LIVE CATS: 12  |  PACKS: General
+M3U:       http://207.246.114.254:25461/get.php?username=gabysports&password=gabysports&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:31] ★ GOLD
+HOST:      http://ktpremium.site:2095
+USER:      jin365  |  PASS: 365365365
+EXP:       Unlimited  |  MAX_CONN: 100  |  ACTIVE: 26
+LIVE CATS: 17  |  PACKS: BEIN, SPORT
+M3U:       http://ktpremium.site:2095/get.php?username=jin365&password=365365365&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ GOLD
+HOST:      http://canal-pro.xyz:8080
+USER:      gerardojerez2  |  PASS: 8vvuz9
+EXP:       2026-07-02  |  MAX_CONN: 3  |  ACTIVE: 0
+LIVE CATS: 125  |  PACKS: BEIN, DAZN, CANAL, PPV, NBA, NFL, SPORT
+M3U:       http://canal-pro.xyz:8080/get.php?username=gerardojerez2&password=8vvuz9&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ GOLD
+HOST:      http://gomn.xplus2.xyz:2095
+USER:      Tourobox1-qwHLOBrZm2  |  PASS: FkAk7t0uzF
+EXP:       2033-09-02  |  MAX_CONN: 4  |  ACTIVE: 0
+LIVE CATS: 16  |  PACKS: BEIN, SPORT
+M3U:       http://gomn.xplus2.xyz:2095/get.php?username=Tourobox1-qwHLOBrZm2&password=FkAk7t0uzF&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ GOLD
+HOST:      http://87.98.133.16:2095
+USER:      Raulpascualoficina  |  PASS: Raulpascualoficinapsw
+EXP:       Unlimited  |  MAX_CONN: 2  |  ACTIVE: 3
+LIVE CATS: 23  |  PACKS: DAZN, HBO, UFC, NBA, NFL, SPORT
+M3U:       http://87.98.133.16:2095/get.php?username=Raulpascualoficina&password=Raulpascualoficinapsw&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:32] ★ GOLD
+HOST:      http://cdn-u.me:2095
+USER:      504145389  |  PASS: 425778997
+EXP:       2028-01-28  |  MAX_CONN: 3  |  ACTIVE: 0
+LIVE CATS: 108  |  PACKS: BEIN, HBO, SPORT
+M3U:       http://cdn-u.me:2095/get.php?username=504145389&password=425778997&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:33] ★ GOLD
+HOST:      http://smarterstv99.dyndns.tv:25461
+USER:      Nelsonxchange  |  PASS: rQzrsMj46j
+EXP:       Unlimited  |  MAX_CONN: 101  |  ACTIVE: 17
+LIVE CATS: 54  |  PACKS: DAZN, PPV, SPORT
+M3U:       http://smarterstv99.dyndns.tv:25461/get.php?username=Nelsonxchange&password=rQzrsMj46j&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:33] ★ GOLD
+HOST:      http://bgdc.live:25461
+USER:      ryanm1000  |  PASS: 6062801911
+EXP:       2026-05-09  |  MAX_CONN: 2  |  ACTIVE: 2
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://bgdc.live:25461/get.php?username=ryanm1000&password=6062801911&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:33] ★ GOLD
+HOST:      http://bocian.io:8880
+USER:      NL753811  |  PASS: 552284900
+EXP:       2030-12-31  |  MAX_CONN: 3  |  ACTIVE: 3
+LIVE CATS: 6  |  PACKS: PPV, SPORT
+M3U:       http://bocian.io:8880/get.php?username=NL753811&password=552284900&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:34] ★ GOLD
+HOST:      http://mainsev.serveftp.com:8880
+USER:      alin-radu  |  PASS: w67sdeaxsk
+EXP:       2026-05-15  |  MAX_CONN: 3  |  ACTIVE: 0
+LIVE CATS: 40  |  PACKS: SPORT
+M3U:       http://mainsev.serveftp.com:8880/get.php?username=alin-radu&password=w67sdeaxsk&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:34] ★ GOLD
+HOST:      http://dreamtv22.info:25461
+USER:      443964419984  |  PASS: 633901527597
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 47  |  PACKS: SKY, BEIN, SPORT
+M3U:       http://dreamtv22.info:25461/get.php?username=443964419984&password=633901527597&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:34] ★ GOLD
+HOST:      http://tkosportz.live:25461
+USER:      Z6sdzkwyjR  |  PASS: 8QXVwqYZhF
+EXP:       2026-05-28  |  MAX_CONN: 2  |  ACTIVE: 0
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://tkosportz.live:25461/get.php?username=Z6sdzkwyjR&password=8QXVwqYZhF&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:35] ★ GOLD
+HOST:      http://jettv.pro:25461
+USER:      kimmyjohns67  |  PASS: 4403215
+EXP:       2026-06-05  |  MAX_CONN: 2  |  ACTIVE: 0
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://jettv.pro:25461/get.php?username=kimmyjohns67&password=4403215&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:35] ★ GOLD
+HOST:      http://51.81.106.100:25461
+USER:      garretth2024  |  PASS: 6065452377
+EXP:       2026-06-05  |  MAX_CONN: 3  |  ACTIVE: 3
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://51.81.106.100:25461/get.php?username=garretth2024&password=6065452377&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:35] ★ GOLD
+HOST:      http://latinapro.net:25461
+USER:      lazaroperez  |  PASS: perez3
+EXP:       2026-09-09  |  MAX_CONN: 2  |  ACTIVE: 2
+LIVE CATS: 17  |  PACKS: SPORT
+M3U:       http://latinapro.net:25461/get.php?username=lazaroperez&password=perez3&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:36] ★ GOLD
+HOST:      http://dreamtv22.info:25461
+USER:      139220103210  |  PASS: 497655358257
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 47  |  PACKS: SKY, BEIN, SPORT
+M3U:       http://dreamtv22.info:25461/get.php?username=139220103210&password=497655358257&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:37] ★ GOLD
+HOST:      http://rlatinop.com:8880
+USER:      kH8yyEfdj4Jf  |  PASS: cafM6hDmpWwT
+EXP:       2026-12-26  |  MAX_CONN: 3  |  ACTIVE: 0
+LIVE CATS: 68  |  PACKS: CANAL, PPV, UFC, NBA, NFL
+M3U:       http://rlatinop.com:8880/get.php?username=kH8yyEfdj4Jf&password=cafM6hDmpWwT&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:38] ★ GOLD
+HOST:      http://apx-me.com:8880
+USER:      live:persian_share  |  PASS: Hs6guU9ziF
+EXP:       2026-09-05  |  MAX_CONN: 1000  |  ACTIVE: 999
+LIVE CATS: 54  |  PACKS: SKY, SPORT
+M3U:       http://apx-me.com:8880/get.php?username=live:persian_share&password=Hs6guU9ziF&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:38] ★ GOLD
+HOST:      http://87.98.133.16:2095
+USER:      jose-luisa  |  PASS: jose-luisapsw
+EXP:       Unlimited  |  MAX_CONN: 1  |  ACTIVE: 0
+LIVE CATS: 23  |  PACKS: DAZN, HBO, UFC, NBA, NFL, SPORT
+M3U:       http://87.98.133.16:2095/get.php?username=jose-luisa&password=jose-luisapsw&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:39] ★ GOLD
+HOST:      http://skybeyondplus.mine.nu:25461
+USER:      UltrTV99@.ak47  |  PASS: US49gNMRQuFt
+EXP:       Unlimited  |  MAX_CONN: 0  |  ACTIVE: 365
+LIVE CATS: 82  |  PACKS: SKY, DAZN, HBO, PPV, SPORT, PREMIER
+M3U:       http://skybeyondplus.mine.nu:25461/get.php?username=UltrTV99@.ak47&password=US49gNMRQuFt&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:39] ★ GOLD
+HOST:      http://tkosportz.live:25461
+USER:      yfzsRAblAm  |  PASS: qg0Wqf3Icw
+EXP:       2026-05-17  |  MAX_CONN: 2  |  ACTIVE: 1
+LIVE CATS: 30  |  PACKS: ESPN, PPV, NBA, NFL, SPORT
+M3U:       http://tkosportz.live:25461/get.php?username=yfzsRAblAm&password=qg0Wqf3Icw&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:39] ★ GOLD
+HOST:      http://redworld.pro:8880
+USER:      Sergio2024  |  PASS: MMVNGLGGx5nP
+EXP:       2026-08-09  |  MAX_CONN: 3  |  ACTIVE: 2
+LIVE CATS: 66  |  PACKS: CANAL, PPV, UFC, NBA, NFL
+M3U:       http://redworld.pro:8880/get.php?username=Sergio2024&password=MMVNGLGGx5nP&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+
+[2026-05-07 11:59:40] ★ GOLD
+HOST:      http://gomn.xplus2.xyz:2095
+USER:      Tourobox1-6Je0UzDYEU  |  PASS: XBrIy8xGxa
+EXP:       2033-08-20  |  MAX_CONN: 4  |  ACTIVE: 0
+LIVE CATS: 16  |  PACKS: BEIN, SPORT
+M3U:       http://gomn.xplus2.xyz:2095/get.php?username=Tourobox1-6Je0UzDYEU&password=XBrIy8xGxa&type=m3u_plus&output=ts
+───────────────────────────────────────────────────────
+

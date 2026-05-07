@@ -1,0 +1,53 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (576p)
+https://cdn10jtedge.indihometv.com/atm/DASH/alquran/alquran-avc1_2500000=7-3277707030000000.mpd
+#EXTINF:-1 tvg-id="JeddahRadio.sa@SD",Jeddah Radio (1080p)
+https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (360p)
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8
+#EXTINF:-1 tvg-id="SaudiaRadio.sa@SD",Saudia Radio (1080p)
+https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8
+#EXTINF:-1 tvg-id="QuranRadio.sa@SD",Quran Radio (1080p)
+https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8
+#EXTINF:-1 tvg-id="NidaeAlIslamRadio.sa@SD",Nidae AlIslam Radio (1080p)
+https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8
+#EXTINF:-1 tvg-id="AsharqRadio.sa@SD",Asharq Radio (1080p)
+https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8
+#EXTINF:-1 tvg-id="RotanaMusic.sa@SD",Rotana Music (1080p) [Geo-blocked]
+https://rotana.hibridcdn.net/rotananet/music_net-7Y83PP5adWixDF93/playlist.m3u8
+#EXTINF:-1 tvg-id="AlQuranAlKareemTV.sa@SD",Al Quran Al Kareem TV (720p)
+http://m.live.net.sa:1935/live/quran/playlist.m3u8
+#EXTINF:-1 tvg-id="DeluxeMusic.de@SD",Deluxe Music (720p)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Anatomía de Grey S13 E22" tvg-logo="https://image.tmdb.org/t/p/w300/otiwaJ1zqM4iDamtvtaH59VGOIf.jpg" group-title="★ A-D ★ ",Anatomía de Grey S13 E22
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/36816.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Caballero Luna S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/2TuF6ZbrUzvH1xcvFHZHIITwFiA.jpg" group-title="★ A-D ★ ",Caballero Luna S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/37571.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Gotham S03 E12" tvg-logo="https://image.tmdb.org/t/p/w300/rTxX19eDXmTVmIn4A4hG62gj2Ju.jpg" group-title="★ E-G ★ ",Gotham S03 E12
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39433.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Grimm S02 E15" tvg-logo="https://image.tmdb.org/t/p/w300/wKMTv7P2lrHGISkl5PkH5kkfa1A.jpg" group-title="★ E-G ★ ",Grimm S02 E15
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39632.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Juego de tronos S04 E02" tvg-logo="https://image.tmdb.org/t/p/w300/zOeaRpAKbrATuVe8Z5MtVJfair9.jpg" group-title="★ H-M ★",Juego de tronos S04 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39978.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Isabel S03 E07" tvg-logo="https://image.tmdb.org/t/p/w300/sGaTvGEKHMTVRWNlmXLpEs0tg36.jpg" group-title="★ H-M ★",Isabel S03 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39923.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Isabel S03 E08" tvg-logo="https://image.tmdb.org/t/p/w300/k4MsS1rz6ZGBWxpjiVR7ewtVh1Z.jpg" group-title="★ H-M ★",Isabel S03 E08
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/39924.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Last Kingdom S05 E10" tvg-logo="https://image.tmdb.org/t/p/w300/yAafXX6P0TmN9UJQFfMTvqjBOkK.jpg" group-title="★ T-Z ★",The Last Kingdom S05 E10
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45645.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Rookie S03 E08" tvg-logo="https://image.tmdb.org/t/p/w300/5z05FOcANCgPPJaqhYenc9RMVH1.jpg" group-title="★ T-Z ★",The Rookie S03 E08
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44326.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Walking Dead: Dead City S02 E01" tvg-logo="https://image.tmdb.org/t/p/w300/vAUAlMtVBK71LcGu8bKWBH6ufgB.jpg" group-title="★ T-Z ★",The Walking Dead: Dead City S02 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/46802.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hijos de la anarquía S07 E09" tvg-logo="https://image.tmdb.org/t/p/w300/bj3cacbceL8a8MtveZ4W6GLGgx6.jpg" group-title="★ H-M ★",Hijos de la anarquía S07 E09
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/48024.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Pablo Escobar, el patrón del mal S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/iK19qMtV7nLkBQ6s8NnQPs4iwyO.jpg" group-title="★ N-S ★",Pablo Escobar, el patrón del mal S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64299.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Chicago Fire S01 E15" tvg-logo="https://image.tmdb.org/t/p/w300/ucGEmJVCDT3wgTVH116H9k2rj7E.jpg" group-title="★ A-D ★ ",Chicago Fire S01 E15
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57710.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La Reina del Flow S01 E77" tvg-logo="https://image.tmdb.org/t/p/w300/kHY0tvvcmTvLO835TnRh3P2Aim0.jpg" group-title="★ H-M ★",La Reina del Flow S01 E77
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59612.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La Reina del Flow S02 E04" tvg-logo="https://image.tmdb.org/t/p/w300/aVh1amb9yaLTFJICHVbLsIGsWOW.jpg" group-title="★ H-M ★",La Reina del Flow S02 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59621.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Dark Winds S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/dDzSNc60CABduYIVH1QpNqYR4bR.jpg" group-title="★ A-D ★ ",Dark Winds S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/62681.mkv

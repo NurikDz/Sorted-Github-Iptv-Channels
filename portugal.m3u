@@ -1,0 +1,43 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="TVIKIM.my@SD",TVIKIM
+https://edge-sg1.vediostream.com/abr/tvikim/playlist.m3u8
+#EXTINF:-1 tvg-id="DeluxeMusic.de@SD",Deluxe Music (720p)
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+#EXTINF:-1 tvg-id="BibelTVImpuls.de@SD",Bibel TV Impuls (720p)
+https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="El abogado del Lincoln S04 E04" tvg-logo="https://image.tmdb.org/t/p/w300/jzgVP09rtpwD7xRazNRAwVgBt1A.jpg" group-title="★ E-G ★ ",El abogado del Lincoln S04 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63031.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La materia oscura S02 E01" tvg-logo="https://image.tmdb.org/t/p/w300/dVqcSoLziJKP7e1fD32cceTSicW.jpg" group-title="★ H-M ★",La materia oscura S02 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40333.mkv
+#EXTINF:-1 tvg-id="" tvg-name="La sangre helada S01 E06" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9CM0ca8pX1os3SJ24hsIc0nN8ph.jpg" group-title="★ H-M ★",La sangre helada S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40616.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sagrada familia S02 E04" tvg-logo="https://image.tmdb.org/t/p/w300/tVIWqBspAVo2GDHabrx9YKrnndp.jpg" group-title="★ N-S ★",Sagrada familia S02 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/42928.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Outpost S04 E04" tvg-logo="https://image.tmdb.org/t/p/w300/opan53VLVf2hTeYmi320Sics7UY.jpg" group-title="★ T-Z ★",The Outpost S04 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/44298.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Ayla y Los Mirror S01 E30" tvg-logo="https://image.tmdb.org/t/p/w300/1mSJ7DzEPpTvIMim9D8a19zntaz.jpg" group-title="★ A-D ★ ",Ayla y Los Mirror S01 E30
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/58893.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Henry Danger S05 E28" tvg-logo="https://image.tmdb.org/t/p/w300/4rtpu0827hVJJhxjufmhw42DdT2.jpg" group-title="★ H-M ★",Henry Danger S05 E28
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/59019.mkv
+#EXTINF:-1 tvg-id="" tvg-name="House S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/zPQe0nh81i8rTpJej8IAAIBo48i.jpg" group-title="★ H-M ★",House S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61032.mkv
+#EXTINF:-1 tvg-id="" tvg-name="House S03 E20" tvg-logo="https://image.tmdb.org/t/p/w300/w24M2jmfViXEqR3lorTPszP8qWX.jpg" group-title="★ H-M ★",House S03 E20
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61097.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Veronika S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/sic807kNYK2uADOJRRU3gcOXfPj.jpg" group-title="★ SERIES_2024 ★",Veronika S01 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61427.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sicilia Express S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/e61wVJHhRmfuQsSDG7uElXSPJMg.jpg" group-title="★ SERIES_2025 ★",Sicilia Express S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61741.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sicilia Express S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/pc0bVgbZubivXW4zQxZfns0gfNw.jpg" group-title="★ SERIES_2025 ★",Sicilia Express S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61742.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sicilia Express S01 E05" tvg-logo="https://image.tmdb.org/t/p/w300/5jg5ewfNJLVmq2Qhru2wQrOUsbP.jpg" group-title="★ SERIES_2025 ★",Sicilia Express S01 E05
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61743.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Sicilia Express S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/8YMJ6a1mMLVBmMMDgc2NT3nxt5z.jpg" group-title="★ SERIES_2025 ★",Sicilia Express S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/61740.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El infierno de las mujeres S01 E06" tvg-logo="https://image.tmdb.org/t/p/w300/cZ063sxVQR2DNJBu9gJsIccApnJ.jpg" group-title="★ SERIES_2026 ★",El infierno de las mujeres S01 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/65174.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Vigilados, Person of Interest S01 E04" tvg-logo="https://image.tmdb.org/t/p/w300/apZXHn9NmuhSOHD5yjTvIE5ZgfM.jpg" group-title="★ T-Z ★",Vigilados, Person of Interest S01 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/63700.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Clásico americano S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/cjlQCOUsobCk3GyWmm5NvRvVA1W.jpg" group-title="★ SERIES_2026 ★",Clásico americano S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64903.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Clásico americano S01 E02" tvg-logo="https://image.tmdb.org/t/p/w300/mfSbYX0q9UynsHZzmlFSc6cLP3x.jpg" group-title="★ SERIES_2026 ★",Clásico americano S01 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64902.mkv

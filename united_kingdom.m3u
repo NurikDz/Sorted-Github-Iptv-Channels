@@ -1,0 +1,21 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="KaufBeiTV.de@SD",KaufBei TV
+https://elephant.t62a.com/hls/8103/index.m3u8
+#EXTINF:-1 tvg-id="KaufBeiTV.de@SD",KaufBei TV (576p)
+https://api.alpaca.t62a.com/hls/9103/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Los enviados S01 E07" tvg-logo="https://image.tmdb.org/t/p/w300/2WZdfybH8BTZ0cjeHdxItVo9RhR.jpg" group-title="★ H-M ★",Los enviados S01 E07
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/40895.mkv
+#EXTINF:-1 tvg-id="" tvg-name="New Amsterdam S01 E18" tvg-logo="https://image.tmdb.org/t/p/w300/TbbcU1sxsBDHZf2Nd4r1FdCEob.jpg" group-title="★ N-S ★",New Amsterdam S01 E18
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/64221.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Silo S02 E06" tvg-logo="https://image.tmdb.org/t/p/w300/aAPo83kOC5mfgcOado49ijWITVo.jpg" group-title="★ N-S ★",Silo S02 E06
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/43197.mkv
+#EXTINF:-1 tvg-id="" tvg-name="The Last Kingdom S05 E04" tvg-logo="https://image.tmdb.org/t/p/w300/4ijT7nExP471dItvtuOLszaw5Rh.jpg" group-title="★ T-Z ★",The Last Kingdom S05 E04
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/45639.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Prison Break S04 E13" tvg-logo="https://image.tmdb.org/t/p/w300/cn42lg5v8utJVhh5fbBcYL9UOtk.jpg" group-title="★ N-S ★",Prison Break S04 E13
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/46972.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Apuesta S01 E01" tvg-logo="https://image.tmdb.org/t/p/w300/a8ZqsnoJ45i36ITVZ52korN3lDc.jpg" group-title="★ SERIES_2025 ★",Apuesta S01 E01
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47075.mkv
+#EXTINF:-1 tvg-id="" tvg-name="Hijos de la anarquía S04 E02" tvg-logo="https://image.tmdb.org/t/p/w300/9Y8wYnrybBctsEe1K8mpfZlGYeG.jpg" group-title="★ H-M ★",Hijos de la anarquía S04 E02
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/47977.mkv
+#EXTINF:-1 tvg-id="" tvg-name="El juego de la pirámide S01 E03" tvg-logo="https://image.tmdb.org/t/p/w300/swqK0Iu4obsHABbcqQPJjdYghPp.jpg" group-title="★ SERIES_2025 ★",El juego de la pirámide S01 E03
+http://87.98.133.16:2095/series/Raulpascualoficina/Raulpascualoficinapsw/57012.mkv
